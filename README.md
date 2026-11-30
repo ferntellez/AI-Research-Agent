@@ -28,7 +28,7 @@ Language: Python 3.12
 
 
 Setup:
-git clone https://github.com/yourusername/research-agent
+git clone (https://github.com/ferntellez/AI-Research-Agent.git)
 cd research-agent
 python -m venv venv
 venv\\Scripts\\Activate.ps1
