@@ -20,9 +20,13 @@ How it works:
 
 Tech stack:
 LLM: Groq (openai/gpt-oss-120b)
+
 Web search: Tavily API
+
 Scraping: BeautifulSoup4
+
 Vector memory: ChromaDB
+
 Language: Python 3.12
 
 
